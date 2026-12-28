@@ -51,5 +51,5 @@ for(int i = 0; i <= row; i++){
 - `%6ld` gives each number a fixed 6-char length so they fit nicely.  
 
 ## Note to Self 
-I can probably optimize the combination function so it doesnt have to calculate big number like `factorial(21)` i think.
+I can *probably* optimize the combination function so it doesnt have to calculate big number like `factorial(21)` i think. i mean like thts a big number am i right
 
