@@ -1,12 +1,7 @@
-// C program to print a pascal triangle with a user inputted height
+// C program to print a pascal triangle with a user inputted row count
 // works until 21
 // calculating factorial for each is lowk so inefficient lmao
 #include <stdio.h>
-
-typedef enum {
-    False, True
-} Bool;
-
 
 void triangle_print(int height){
     for(int i = 0; i < height; i++){
