@@ -1,6 +1,6 @@
 # Pascal's Triangle Printer
 
-A C program that asks for an integer `row ≥ 0`, then prints a **Pascal's Triangle** up until that row. This program utilizes Pascal's Triangle's relation with binomial coefficent.
+A small C program that asks for an integer `row ≥ 0`, then prints a **Pascal's Triangle** up until that row. This program utilizes Pascal's Triangle's relation with binomial coefficent.
 
 ## How It Works
 
@@ -48,7 +48,7 @@ for(int i = 0; i <= row; i++){
     printf("\n");
 }
 ```
-- `%6ld` gives each number a fixed 6-char length so they fit nicely.  
+- `%6ld` formatting gives each number a fixed 6-char length  so they fit nicely.  
 
 ## Note to Self 
 I can *probably* optimize the combination function so it doesnt have to calculate big number like `factorial(21)` i think. i mean like thts a big number am i right

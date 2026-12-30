@@ -3,18 +3,6 @@
 // calculating factorial for each is lowk so inefficient lmao
 #include <stdio.h>
 
-void triangle_print(int height){
-    for(int i = 0; i < height; i++){
-        for(int k = 0; k <= (height - i); k++){
-            printf("   ");
-        }
-        for(int j = 0; j <= i; j++){
-            printf("[##]  ");
-        }
-        printf("\n");
-    }
-}
-
 unsigned long long factorial(int num){
     if(num == 0 || num == 1){
         return 1;
