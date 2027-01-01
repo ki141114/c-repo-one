@@ -1,0 +1,46 @@
+0
+
+1 - 12
+
+13 - 19 --teen                                              
+
+2x, 3x, 4x, ..., 9x -- twenty _, thirty _, ..., ninety _    
+                > seventy[7] three[5] = 13
+
+1xx - 9xx -- [1 - 9] hundred *{and} _ _
+                > three[5] hundred[7] seventy[7] three[5] = char[27]
+
+thousand, million, billion, trillion, quadrillion, quintillion, sextillion, septillion, ... are we just counting wait wha
+
+mi-, bi-, tri-, quadri-, quinti-, sexti-, septi-, octi-, noni-, deci- + [llion]
+                            quintillion[11]
+
+82591750275
+
+parse -> 82,591,750,275
+> 82  + bi + llion      i = 3
+> 591 + mi + llion      i = 2
+> 750 + thousand        i = 1
+> 275                   i = 0
+
+___
+xyz ->  x {0}       ->  ""
+        x {1 - 9}   ->  x hundred *{and}  yz -> y {0}       -> "" 
+                                                y {1}       -> {ten, eleven, twelve, ..., nineteen}
+                                                y {2 - 9}   ->  {twenty, thirty, ..., ninety} z
+case i 
+    0       -> ""
+    1       -> thousand
+    2 - 11  -> {mi-, bi-, tri-, ..., deci-} + llion
+
+
+
+
+5561h57985hfu9289839392
+
+5 561 579 859 289 839 392
+
+e> your number should be less than a undecillion (10 ^ 36)
+(max 36 digit)
+
+max char count per chunk is 39 (three hundred seventy three quintillion)
